@@ -40,7 +40,7 @@ export default function Header({ onNavigate }: HeaderProps) {
             </div>
             <div className="hidden md:block">
               <h1 className="text-xl font-bold text-foreground">روائع الجمال</h1>
-              <p className="text-sm text-muted-foreground">لتنسيق الحدائق</p>
+              <p className="text-sm text-muted-foreground"> لتصميم وتنسيق الحدائق</p>
             </div>
           </div>
 
@@ -64,11 +64,11 @@ export default function Header({ onNavigate }: HeaderProps) {
               variant="default" 
               className="gap-2"
               data-testid="button-call-now"
-              onClick={() => window.open('tel:0561172817', '_self')}
+              onClick={() => window.open('tel:0541679046', '_self')}
             >
               <Phone className="w-4 h-4" />
-              <span>اتصل الآن</span>
-              <span className="font-semibold">0561172817</span>
+              <span> تواصل معنا</span>
+              <span className="font-semibold"></span>
             </Button>
           </div>
 
@@ -110,11 +110,11 @@ export default function Header({ onNavigate }: HeaderProps) {
                 variant="default" 
                 className="gap-2 mt-2"
                 data-testid="button-call-now-mobile"
-                onClick={() => window.open('tel:0561172817', '_self')}
+                onClick={() => window.open('tel:0541679046', '_self')}
               >
                 <Phone className="w-4 h-4" />
                 <span>اتصل الآن</span>
-                <span className="font-semibold">0561172817</span>
+                <span className="font-semibold">0541679046</span>
               </Button>
             </nav>
           </motion.div>

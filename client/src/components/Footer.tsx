@@ -59,12 +59,12 @@ export default function Footer() {
                 <span>0541679046</span>
               </a>
               <a 
-                href="tel:0561172817" 
+                href="tel:0541679046" 
                 className="flex items-center gap-2 text-background/80 hover:text-turquoise transition-colors"
                 data-testid="link-footer-phone-alt"
               >
                 <Phone className="w-5 h-5" />
-                <span>0561172817</span>
+                <span>0541679046</span>
               </a>
               <div className="flex items-center gap-2 text-background/80">
                 <Mail className="w-5 h-5" />
